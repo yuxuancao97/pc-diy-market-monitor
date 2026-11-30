@@ -24,7 +24,7 @@ const shared = join(root, "shared");
 git(root, "clone", "-q", origin, shared);
 git(shared, "checkout", "-q", "-b", "main");
 mkdirSync(join(shared, "scripts"));
-for (const file of ["main-guard.mjs", "worktree.mjs"]) cpSync(join(here, "scripts", file), join(shared, "scripts", file));
+for (const file of ["main-guard.mjs", "worktree.mjs", "secret-scan.mjs"]) cpSync(join(here, "scripts", file), join(shared, "scripts", file));
 cpSync(join(here, ".githooks"), join(shared, ".githooks"), { recursive: true });
 writeFileSync(join(shared, "package.json"), JSON.stringify({ type: "module", scripts: {
   test: "node -e \"process.exit(require('fs').existsSync('FAIL') ? 1 : 0)\"",
