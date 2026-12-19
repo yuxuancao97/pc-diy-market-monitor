@@ -1,0 +1,13 @@
+[
+ {
+  "item": "512Gb TLC",
+  "board": "NAND wafer spot",
+  "session_avg": 10.069,
+  "change_pct": -20.46,
+  "low": 8,
+  "high": 15,
+  "as_of": "2026-12-07",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/flash/flash_spot"
+ }
+]
