@@ -1,0 +1,112 @@
+[
+ {
+  "item": "DDR5 16Gb (2Gx8) 4800/5600",
+  "board": "DRAM spot",
+  "session_avg": 47.729,
+  "change_pct": -1.38,
+  "low": 33.5,
+  "high": 60,
+  "as_of": "2026-12-31",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "DDR5 16Gb (2Gx8) eTT",
+  "board": "DRAM spot",
+  "session_avg": 29.6,
+  "change_pct": 0,
+  "low": 28,
+  "high": 31.4,
+  "as_of": "2026-12-31",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "DDR4 16Gb (2Gx8) 3200",
+  "board": "DRAM spot",
+  "session_avg": 60.625,
+  "change_pct": -1.82,
+  "low": 35,
+  "high": 90,
+  "as_of": "2026-12-31",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "DDR4 16Gb (2Gx8) eTT",
+  "board": "DRAM spot",
+  "session_avg": 9.838,
+  "change_pct": -0.88,
+  "low": 9.3,
+  "high": 10.2,
+  "as_of": "2026-12-31",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "DDR4 8Gb (1Gx8) 3200",
+  "board": "DRAM spot",
+  "session_avg": 37.4,
+  "change_pct": -0.53,
+  "low": 23.4,
+  "high": 58,
+  "as_of": "2026-12-31",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "DDR4 8Gb (1Gx8) eTT",
+  "board": "DRAM spot",
+  "session_avg": 4.1,
+  "change_pct": -0.73,
+  "low": 3.9,
+  "high": 4.3,
+  "as_of": "2026-12-31",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "DDR3 4Gb 512Mx8 1600/1866",
+  "board": "DRAM spot",
+  "session_avg": 13.837,
+  "change_pct": 0,
+  "low": 9.05,
+  "high": 23.3,
+  "as_of": "2026-12-31",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "DDR5 UDIMM 16GB 4800/5600",
+  "board": "Module spot",
+  "session_avg": 243.267,
+  "change_pct": -0.14,
+  "low": 225,
+  "high": 276,
+  "as_of": "2026-12-21",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "DDR4 UDIMM 16GB 3200",
+  "board": "Module spot",
+  "session_avg": 161.436,
+  "change_pct": -0.38,
+  "low": 150,
+  "high": 175,
+  "as_of": "2026-12-21",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ },
+ {
+  "item": "GDDR6 8Gb",
+  "board": "GDDR spot",
+  "session_avg": 12.731,
+  "change_pct": 0.38,
+  "low": 11,
+  "high": 18,
+  "as_of": "2026-12-21",
+  "source_name": "TrendForce",
+  "source_url": "https://www.trendforce.com/price/dram/dram_spot"
+ }
+]
